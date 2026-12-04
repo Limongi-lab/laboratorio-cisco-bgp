@@ -2,7 +2,7 @@
 
 Laboratório de redes desenvolvido no **Cisco Packet Tracer** simulando uma arquitetura corporativa redundante conectada a duas operadoras distintas (Multi-Homed), garantindo alta disponibilidade, segmentação interna e políticas de segurança.
 
-![Topologia da Rede](<img width="728" height="662" alt="Captura de tela 2026-12-04 190542" src="https://github.com/user-attachments/assets/de4b96d2-7d1b-428a-bcf3-93360b640b7b" />)
+![Topologia da Rede](Captura%20de%20tela%202026-12-04%20190542.png)
 
 ## Tecnologias e Protocolos Aplicados
 
